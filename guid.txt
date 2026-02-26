@@ -1,0 +1,7 @@
+got https://scoop.sh/#/ : 
+Quickstart :
+>Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+>Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
+
+search gcc :scoop install main/gcc
+search make : scoop install main/make

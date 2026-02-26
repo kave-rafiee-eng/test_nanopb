@@ -1,0 +1,10 @@
+syntax = "proto2";
+
+message Sample {
+    required int32 temperature = 1;
+    required int32 humidity    = 2;
+}
+
+message Data {
+    repeated Sample samples = 1;
+}

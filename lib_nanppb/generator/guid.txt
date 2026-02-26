@@ -1,0 +1,10 @@
+> winget install protobuf
+> protoc --version # Ensure compiler version is 3+
+
+
+pip install protobuf grpcio-tools
+
+
+python nanopb_generator.py simple.proto
+
+https://jpa.kapsi.fi/nanopb/docs/reference.html
